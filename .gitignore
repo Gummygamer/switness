@@ -1,0 +1,16 @@
+/target/
+
+# Local archives and exported evidence bundles
+.sourcewitness/
+.sourcewitness*/
+evidence_export/
+evidence_export*/
+
+# Local assistant/editor state
+.claude/
+.codex
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.swo

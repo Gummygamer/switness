@@ -1,0 +1,6 @@
+02/02/2026 14:31 - Bruno: First message
+02/02/2026 14:32 - Ana: <Media omitted>
+02/02/2026 14:33 - Bruno: <attached: report.pdf>
+02/02/2026 14:34 - Ana: ok thanks
+this is a continuation line
+03/02/2026 09:00 - Bruno: bom dia
