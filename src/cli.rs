@@ -16,7 +16,8 @@ pub struct Cli {
 pub enum Command {
     /// Initialize an archive directory.
     Init {
-        /// Archive directory to create (e.g. .sourcewitness)
+        /// Archive directory to create (defaults to current directory)
+        #[arg(default_value = ".")]
         archive_dir: PathBuf,
     },
 
